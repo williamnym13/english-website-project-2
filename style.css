@@ -1,0 +1,81 @@
+@font-face {
+    font-family: Klyra Demo Regular;
+    src: url(KlyraDemoRegular-nAKpY.otf);
+}
+* {
+    font-family: Klyra Demo Regular;
+    text-shadow: 0.5px 0.5px 0.5px gray;
+}
+html, body {
+    height: 100%;
+    padding: 0;
+    margin: 0;
+}
+.main-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    background-image: url(https://plus.unsplash.com/premium_photo-1675865394105-f4b090661646?q=80&w=1450&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    border: 5px solid green;
+    border-radius: 5px;
+}
+
+#h1-header {
+    text-shadow: 3px 3px 8px green;
+}
+
+.nav-elements ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    list-style-type: none;
+    gap: 2rem;
+    margin-bottom: 100px;
+}
+
+.nav-btn a {
+    text-decoration: none;
+    color: white;
+    background-color: green;
+    padding: 20px;
+    border: 5px solid darkgreen;
+    border-radius: 10px;
+}
+
+.nav-elements a:hover {
+    color: black;
+    background-color: orange;
+    border: 5px solid darkred;
+}
+
+.first-paragraph {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-left: 200px;
+    padding-right: 200px;
+}
+
+.second-paragraph {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-left: 200px;
+    padding-right: 200px;
+}
+
+.imgs {
+    height: 300px;
+    border: 2px black solid;
+    border-radius: 4px;
+}
+
+p {
+    font-size: larger
+}
